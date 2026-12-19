@@ -363,4 +363,152 @@ h3 {
   }
 }
 
+/* Second page: Developer Manager (no sidebar, single reading column) */
+.page-second .top-bar {
+  height: 120px;
+  padding: 0 24px;
+}
+.page-second .name {
+  position: relative;
+  left: auto;
+  right: auto;
+  height: 120px;
+}
+.page-second .name .abs-center {
+  margin-top: 0;
+}
+.page-name {
+  margin: 0;
+  font-family: "Raleway";
+  font-size: 26px;
+  line-height: 32px;
+  letter-spacing: 10px;
+  font-weight: 300;
+  color: #FFF;
+}
+.page-second .content-container {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 60px 40px 80px;
+}
+.page-second .title {
+  margin-bottom: 20px;
+}
+.page-second .separator {
+  margin-bottom: 50px;
+}
+.page-meta {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.page-second .greyed + .page-meta,
+.page-second .greyed + .translate + .page-meta {
+  margin-top: -8px;
+}
+.sub-label {
+  max-width: 580px;
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 10px;
+}
+.path.board {
+  margin-bottom: 50px;
+}
+.page-second .content-container > p.long-margin {
+  max-width: 580px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 580px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+.facts dt {
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 4px;
+}
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.duties {
+  max-width: 580px;
+  margin: 0 auto 50px;
+  padding-left: 20px;
+}
+.duties li {
+  margin-bottom: 14px;
+}
+.duties li::marker {
+  color: #999;
+}
+
+.path {
+  list-style: none;
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 0;
+}
+.path li {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #DDD;
+}
+.path li:last-child {
+  border-bottom: 0;
+}
+.path .when {
+  white-space: nowrap;
+  color: #666;
+  font-variant-numeric: tabular-nums;
+}
+
+@media screen and (max-width: 640px) {
+  .greyed {
+    letter-spacing: 3px;
+  }
+  .facts {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .path li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .page-name {
+    font-size: 20px;
+    letter-spacing: 6px;
+  }
+}
+
+@media print {
+  .lang-bar {
+    display: none;
+  }
+  .page {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+  }
+  .page-second {
+    break-before: page;
+  }
+  * {
+    transition: none;
+  }
+}
+
 /*# sourceMappingURL=styles.css.map */
